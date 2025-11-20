@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/* Basic CSS reset and typography using Tailwind */
+html {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply bg-gray-900 text-gray-100 antialiased;
+}
+
+/* Custom range slider styling using Tailwind utilities */
+input[type="range"] {
+  @apply w-full h-2 bg-gray-700 rounded-lg appearance-none cursor-pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  @apply appearance-none w-5 h-5 bg-indigo-500 rounded-full cursor-pointer border-2 border-gray-800 shadow-md;
+  transition: all 0.2s ease;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  @apply bg-indigo-600 shadow-lg;
+  transform: scale(1.1);
+}
+
+input[type="range"]::-moz-range-thumb {
+  @apply w-5 h-5 bg-indigo-500 rounded-full cursor-pointer border-2 border-gray-800 shadow-md;
+  transition: all 0.2s ease;
+}
+
+/* Focus styles for accessibility */
+input:focus,
+select:focus,
+button:focus {
+  @apply outline-none ring-2 ring-indigo-500 ring-offset-2 ring-offset-gray-900;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  @apply w-1.5;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-800 rounded;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-600 rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-500;
+}
