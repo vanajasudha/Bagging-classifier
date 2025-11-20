@@ -84,7 +84,6 @@ An interactive web application for visualizing and understanding **Bagging (Boot
 ![Documentation 1](./screenshots/documentation-u1.png)
 ![Documentation 2](./screenshots/documentation-u2.png)
 
-
 ## 🚀 Getting Started
 
 ### 1. Clone the Repository
